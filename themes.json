@@ -1,0 +1,6 @@
+{
+  "themes": [
+    { "id": "nord", "repo": "ScreechManOne/most-theme-nord" },
+    { "id": "paper", "repo": "ScreechManOne/most-theme-paper" }
+  ]
+}
